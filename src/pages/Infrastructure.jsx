@@ -30,23 +30,23 @@ const FACILITIES = [
     tags: ["ISO Compliant", "ESD Protected", "Climate Controlled"],
     images: [
       {
-        src: "https://teknocrats.com/wp-content/uploads/2025/04/Nashik-Main-Plant-768x512.webp",
+        src: "/images/Photos/Panel%20Departments.jpeg",
         alt: "Nashik Main Plant – Front View",
       },
       {
-        src: "https://teknocrats.com/wp-content/uploads/2025/06/Office-infrastructure2-768x512.webp",
+        src: "/images/Photos/Sales%20Team.jpeg",
         alt: "Office Infrastructure",
       },
       {
-        src: "https://teknocrats.com/wp-content/uploads/2025/06/Office-infrastructure-768x512.webp",
+        src: "/images/Photos/Service%20Department.jpeg",
         alt: "Office Setup",
       },
       {
-        src: "https://teknocrats.com/wp-content/uploads/2025/06/Manufctuing-Facility-768x512.webp",
+        src: "/images/Photos/fabrication.jpeg",
         alt: "Manufacturing Facility",
       },
       {
-        src: "https://teknocrats.com/wp-content/uploads/2025/06/Manufcting-facility-1-768x431.webp",
+        src: "/images/Photos/PLC%20COntrol%20Tranning.jpeg",
         alt: "Production Floor",
       },
     ],
@@ -64,27 +64,27 @@ const FACILITIES = [
     tags: ["CNC Machining", "Powder Coating", "Precision Welding"],
     images: [
       {
-        src: "https://teknocrats.com/wp-content/uploads/2025/04/WhatsApp-Image-2025-03-11-at-4.34.41-PM-2-768x576.jpeg",
+        src: "/images/Photos/fabrication.jpeg",
         alt: "Fabrication Shop Floor",
       },
       {
-        src: "https://teknocrats.com/wp-content/uploads/2025/04/WhatsApp-Image-2025-03-11-at-4.34.41-PM-1-768x576.jpeg",
+        src: "/images/Photos/Panel%20Departments.jpeg",
         alt: "Welding Station",
       },
       {
-        src: "https://teknocrats.com/wp-content/uploads/2025/04/WhatsApp-Image-2025-03-11-at-4.34.40-PM-768x576.jpeg",
+        src: "/images/Photos/PLC%20COntrol%20Tranning.jpeg",
         alt: "Panel Assembly",
       },
       {
-        src: "https://teknocrats.com/wp-content/uploads/2025/04/WhatsApp-Image-2025-03-11-at-4.34.48-PM-2-768x576.jpeg",
+        src: "/images/Photos/Service%20Department.jpeg",
         alt: "Quality Inspection",
       },
       {
-        src: "https://teknocrats.com/wp-content/uploads/2025/04/WhatsApp-Image-2025-03-11-at-4.34.41-PM-768x576.jpeg",
+        src: "/images/Photos/Sales%20Team.jpeg",
         alt: "Finished Panels",
       },
       {
-        src: "https://teknocrats.com/wp-content/uploads/2025/04/WhatsApp-Image-2025-03-11-at-4.34.42-PM-1-768x576.jpeg",
+        src: "/images/Photos/fabrication.jpeg",
         alt: "Enclosure Assembly",
       },
     ],
@@ -102,23 +102,23 @@ const FACILITIES = [
     tags: ["Testing Lab", "Servo Integration", "PLC Assembly"],
     images: [
       {
-        src: "https://teknocrats.com/wp-content/uploads/2025/06/WhatsApp-Image-2025-06-11-at-5.30.42-PM-1-768x1024.webp",
+        src: "/images/Photos/PLC%20COntrol%20Tranning.jpeg",
         alt: "Pune Factory Interior",
       },
       {
-        src: "https://teknocrats.com/wp-content/uploads/2025/06/WhatsApp-Image-2025-06-12-at-11.25.12-AM-2-1-768x1024.webp",
+        src: "/images/Photos/Panel%20Departments.jpeg",
         alt: "PLC Assembly Line",
       },
       {
-        src: "https://teknocrats.com/wp-content/uploads/2025/06/WhatsApp-Image-2025-06-12-at-11.25.20-AM-2-1-768x1024.webp",
+        src: "/images/Photos/Service%20Department.jpeg",
         alt: "Testing Station",
       },
       {
-        src: "https://teknocrats.com/wp-content/uploads/2025/06/WhatsApp-Image-2025-06-12-at-11.25.19-AM-1-1-768x1024.webp",
+        src: "/images/Photos/fabrication.jpeg",
         alt: "Control Cabinet Wiring",
       },
       {
-        src: "https://teknocrats.com/wp-content/uploads/2025/06/WhatsApp-Image-2025-06-12-at-11.25.14-AM-1-768x1024.webp",
+        src: "/images/Photos/Sales%20Team.jpeg",
         alt: "Dispatch Area",
       },
     ],
@@ -136,19 +136,19 @@ const FACILITIES = [
     tags: ["After-Sales Service", "Repair & Refurb", "Certified Engineers"],
     images: [
       {
-        src: "https://teknocrats.com/wp-content/uploads/2025/04/70-1.jpg",
+        src: "/images/Photos/Service%20Department.jpeg",
         alt: "Ambad Factory Floor",
       },
       {
-        src: "https://teknocrats.com/wp-content/uploads/2025/04/69-1.jpg",
+        src: "/images/Photos/fabrication.jpeg",
         alt: "Service Workshop",
       },
       {
-        src: "https://teknocrats.com/wp-content/uploads/2025/04/68-1.jpg",
+        src: "/images/Photos/Panel%20Departments.jpeg",
         alt: "Component Testing",
       },
       {
-        src: "https://teknocrats.com/wp-content/uploads/2025/04/72-768x621.png",
+        src: "/images/Photos/PLC%20COntrol%20Tranning.jpeg",
         alt: "Repair Station",
       },
     ],

@@ -151,7 +151,7 @@ export default function About() {
             <div className="about-intro-img-col">
               <div className="about-logo-card">
                 <img
-                  src="https://5.imimg.com/data5/SELLER/Logo/2021/12/LG/YN/IQ/5308242/mcs-120x120.jpeg"
+                  src="/MCS - LOGO.png"
                   alt="Millennium Control System Logo"
                   className="about-logo-img"
                   onError={(e) => { e.currentTarget.style.display = "none"; }}

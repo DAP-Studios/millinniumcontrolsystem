@@ -167,7 +167,7 @@ export default function Admin() {
   const [catName, setCatName] = useState('');
   const [catDesc, setCatDesc] = useState('');
   const [catImgMode, setCatImgMode] = useState('link'); // 'link' | 'device' | 'capture'
-  const [catImgLink, setCatImgLink] = useState('/images/cat_default.jpg');
+  const [catImgLink, setCatImgLink] = useState('/images/Photos/Panel%20Departments.jpeg');
   const [catImgFile, setCatImgFile] = useState('');
   const [catImgCap, setCatImgCap] = useState('');
   const [catBroMode, setCatBroMode] = useState('link'); // 'link' | 'device' | 'capture'
@@ -197,7 +197,7 @@ export default function Admin() {
   const [inlineCatName, setInlineCatName] = useState('');
   const [inlineCatDesc, setInlineCatDesc] = useState('');
   const [inlineCatImgMode, setInlineCatImgMode] = useState('link');
-  const [inlineCatImgLink, setInlineCatImgLink] = useState('/images/cat_default.jpg');
+  const [inlineCatImgLink, setInlineCatImgLink] = useState('/images/Photos/Panel%20Departments.jpeg');
   const [inlineCatImgFile, setInlineCatImgFile] = useState('');
   const [inlineCatImgCap, setInlineCatImgCap] = useState('');
   const [inlineCatBroMode, setInlineCatBroMode] = useState('link');
@@ -444,7 +444,7 @@ export default function Admin() {
     const res = addCategory({
       name: catName.trim(),
       description: catDesc.trim(),
-      image: imgVal || '/images/cat_default.jpg',
+      image: imgVal || '/images/Photos/Panel%20Departments.jpeg',
       brochureUrl: broVal
     });
 
@@ -452,7 +452,7 @@ export default function Admin() {
       setAlert({ type: 'success', message: `Category "${res.category.name}" created successfully!` });
       setCatName('');
       setCatDesc('');
-      setCatImgLink('/images/cat_default.jpg');
+      setCatImgLink('/images/Photos/Panel%20Departments.jpeg');
       setCatImgFile('');
       setCatImgCap('');
       setCatBroLink('');
@@ -491,7 +491,7 @@ export default function Admin() {
       const catRes = addCategory({
         name: inlineCatName.trim(),
         description: inlineCatDesc.trim(),
-        image: inlineImgVal || '/images/cat_default.jpg',
+        image: inlineImgVal || '/images/Photos/Panel%20Departments.jpeg',
         brochureUrl: inlineBroVal
       });
 

@@ -10,7 +10,6 @@ import {
   ChevronRight,
   CircuitBoard,
   Cpu,
-  Factory,
   Gauge,
   Headphones,
   Mail,
@@ -19,14 +18,13 @@ import {
   Pause,
   Play,
   ScanLine,
-  ShieldCheck,
   Sparkles,
   Wrench,
   X,
-  Zap,
 } from 'lucide-react';
 import useSEO from '../hooks/useSEO';
 import { AnimatedNumber, Reveal } from '../components/Motion';
+import TechMesh from '../components/TechMesh';
 
 const FEATURED_PRODUCTS = [
   {
@@ -100,7 +98,7 @@ const SPOTLIGHTS = [
     label: 'Connected factory',
     title: 'Turn production data into faster decisions.',
     description: 'Connect shop-floor control with real-time visibility so teams can spot drift, reduce response time, and improve throughput.',
-    image: '/images/spotlight_smart.png',
+    image: '/images/Photos/PLC%20COntrol%20Tranning.jpeg',
     icon: Network,
     stat: 'Live',
     statLabel: 'production insight',
@@ -110,7 +108,7 @@ const SPOTLIGHTS = [
     label: 'Engineering library',
     title: 'Technical knowledge, closer to the work.',
     description: 'Access product information and application guidance that helps your team specify and maintain the right automation stack.',
-    image: '/images/spotlight_media.png',
+    image: '/images/Photos/Service%20Department.jpeg',
     icon: Cpu,
     stat: '11',
     statLabel: 'product families',
@@ -120,7 +118,7 @@ const SPOTLIGHTS = [
     label: 'Engineering excellence',
     title: 'Celebrate the thinking behind better machines.',
     description: 'We believe the best automation outcomes come from precise design, confident teams, and a culture of continuous improvement.',
-    image: '/images/spotlight_cup.png',
+    image: '/images/Photos/Panel%20Departments.jpeg',
     icon: Sparkles,
     stat: '15+',
     statLabel: 'years in industry',
@@ -247,137 +245,91 @@ export default function Home() {
     <div className="home-v2">
       <ContactDock />
 
-      <section className="home-hero">
-        <div className="home-hero__bg" style={{ backgroundImage: `url('/images/factory_hero_bg.png')` }} />
-        <div className="home-hero__overlay" aria-hidden="true" />
-        
-        {/* Futuristic Blueprint Connections Overlay */}
-        <div className="home-hero__tech-canvas" aria-hidden="true">
-          <svg className="home-hero__tech-svg" viewBox="0 0 700 500" fill="none">
-            <path d="M 120 180 L 260 80 L 460 160" stroke="rgba(56, 189, 248, 0.45)" strokeWidth="1.5" strokeDasharray="5 5" />
-            <path d="M 260 80 L 220 310 L 480 280" stroke="rgba(56, 189, 248, 0.35)" strokeWidth="1.2" />
-            <circle cx="260" cy="80" r="3" fill="#38bdf8" />
-            <circle cx="120" cy="180" r="3" fill="#38bdf8" />
-            <circle cx="220" cy="310" r="3" fill="#38bdf8" />
-            <circle cx="460" cy="160" r="3" fill="#38bdf8" />
-          </svg>
-          <div className="tech-node tech-node--1" title="Control Systems">
-            <CircuitBoard size={16} />
-          </div>
-          <div className="tech-node tech-node--2" title="Robotics">
-            <Bot size={16} />
-          </div>
-          <div className="tech-node tech-node--3" title="Factory Automation">
-            <Factory size={16} />
-          </div>
+     <section className="home-hero">
+  <div
+    className="home-hero__overlay"
+    aria-hidden="true"
+  />
+
+  <TechMesh />
+
+  <div className="site-shell home-hero__layout">
+
+    {/* LEFT — Animated brand position */}
+    <div className="home-hero__brand-column">
+      <div className="home-hero__brand-lockup">
+        <div
+          id="hero-brand-anchor"
+          className="home-hero__brand-anchor"
+          aria-hidden="true"
+        />
+        <div className="home-hero__brand-copy">
+          <strong>Millennium Control System</strong>
+          <span>Industrial Automation</span>
         </div>
+      </div>
+    </div>
 
-        <div className="site-shell home-hero__layout">
-          <div className="home-hero__copy">
-            <div className="home-hero__eyebrow">
-              <span className="home-hero__live-dot" />
-              Millennium Control System
-            </div>
-            <h1 className="home-hero__main-heading">
-              FACTORY AUTOMATION
-            </h1>
-            <p className="home-hero__lead">
-              Empowering industrial enterprises with advanced Mitsubishi Electric control systems, robotics, 
-              drives, and end-to-end integration support.
-            </p>
-            <div className="home-hero__actions">
-              <Link to="/about" className="button button--primary">
-                About Millennium CS <ArrowRight size={18} />
-              </Link>
-              <Link to="/products" className="button button--ghost-light">
-                Explore products <ArrowUpRight size={17} />
-              </Link>
-            </div>
+    {/* RIGHT — Text over animated mesh */}
+    <div className="home-hero__copy">
 
-            {/* Reference image ticker tag at bottom left */}
-            <div className="home-hero__ticker-badge">
-              <span className="ticker-badge__icon">▶</span>
-              <span className="ticker-badge__text">
-                <strong>"Automating the World"</strong> – A global approach in Vapi & Pan-India.
-              </span>
-            </div>
-          </div>
+      <h1 className="home-hero__main-heading">
+        FACTORY
+        <br />
+        AUTOMATION
+      </h1>
 
-          <div className="home-hero__right-container">
-            {/* Vivid Red Highlight Card from Reference Image */}
-            <div className="home-hero__red-card">
-              <h2>Automating <br />the World</h2>
-            </div>
+      <p className="home-hero__lead">
+        Empowering industrial enterprises with advanced
+        Mitsubishi Electric control systems, robotics,
+        drives, and end-to-end integration support.
+      </p>
 
-            <div className="home-hero__showcase">
-              <div className="home-hero__showcase-grid">
-                <Link to="/products?category=melsec-fx5u-series" className="showcase-card">
-                  <div className="showcase-card__header">
-                    <span className="showcase-card__tag">PLC / CONTROL</span>
-                    <span className="showcase-card__num">01</span>
-                  </div>
-                  <h3>Logic & Control</h3>
-                  <div className="showcase-card__media">
-                    <img src="/images/products/melsec-fx5u-series_fx5u-image-png.png" alt="PLC" />
-                  </div>
-                </Link>
+      <div className="home-hero__actions">
+        <Link
+          to="/about"
+          className="button button--primary"
+        >
+          About Millennium CS <ArrowRight size={18} />
+        </Link>
 
-                <Link to="/products?category=inverters-vfd-ac-drive" className="showcase-card">
-                  <div className="showcase-card__header">
-                    <span className="showcase-card__tag">VFD / INVERTER</span>
-                    <span className="showcase-card__num">02</span>
-                  </div>
-                  <h3>Variable Speed</h3>
-                  <div className="showcase-card__media">
-                    <img src="/images/products/inverters-vfd-ac-drive_a800_a840-png.png" alt="VFD" />
-                  </div>
-                </Link>
+        <Link
+          to="/products"
+          className="button button--ghost-light"
+        >
+          Explore products <ArrowUpRight size={17} />
+        </Link>
+      </div>
 
-                <Link to="/products?category=human-machine-interfaces-melhmi-got" className="showcase-card">
-                  <div className="showcase-card__header">
-                    <span className="showcase-card__tag">HMI / INTERFACE</span>
-                    <span className="showcase-card__num">03</span>
-                  </div>
-                  <h3>Operator Display</h3>
-                  <div className="showcase-card__media">
-                    <img src="/images/products/human-machine-interfaces-melhmi-got_got-hmi_feature-png.png" alt="HMI" />
-                  </div>
-                </Link>
+    </div>
+  </div>
 
-                <Link to="/products?category=industrial-robots" className="showcase-card">
-                  <div className="showcase-card__header">
-                    <span className="showcase-card__tag">ROBOTICS / ARMS</span>
-                    <span className="showcase-card__num">04</span>
-                  </div>
-                  <h3>Flexible Robots</h3>
-                  <div className="showcase-card__media">
-                    <img src="/images/products/industrial-robots_products_media_image1.png" alt="Robot" />
-                  </div>
-                </Link>
-              </div>
-            </div>
-          </div>
-        </div>
+  <div className="site-shell home-metrics">
+    <div className="home-metric">
+      <strong>2010</strong>
+      <span>Established</span>
+    </div>
 
-        <div className="site-shell home-metrics">
-          <div className="home-metric">
-            <strong>2010</strong>
-            <span>Established</span>
-          </div>
-          <div className="home-metric">
-            <strong><AnimatedNumber value={15} suffix="+" /></strong>
-            <span>Years of experience</span>
-          </div>
-          <div className="home-metric">
-            <strong><AnimatedNumber value={11} /></strong>
-            <span>Product families</span>
-          </div>
-          <div className="home-metric">
-            <strong>IND</strong>
-            <span>Pan-India service</span>
-          </div>
-        </div>
-      </section>
+    <div className="home-metric">
+      <strong>
+        <AnimatedNumber value={15} suffix="+" />
+      </strong>
+      <span>Years of experience</span>
+    </div>
+
+    <div className="home-metric">
+      <strong>
+        <AnimatedNumber value={11} />
+      </strong>
+      <span>Product families</span>
+    </div>
+
+    <div className="home-metric">
+      <strong>IND</strong>
+      <span>Pan-India service</span>
+    </div>
+  </div>
+</section>
 
       <section className="home-section home-section--capabilities">
         <div className="site-shell">
@@ -493,7 +445,12 @@ export default function Home() {
               onMouseEnter={() => setIsPaused(true)}
               onMouseLeave={() => setIsPaused(false)}
             >
-              <img key={activeSpotlight.image} src={activeSpotlight.image} alt="" />
+              <img
+                key={activeSpotlight.image}
+                src={activeSpotlight.image}
+                alt={activeSpotlight.title}
+                loading="lazy"
+              />
               <div className="spotlight-v2__media-overlay" />
               <div className="spotlight-v2__measure spotlight-v2__measure--one">A / 240</div>
               <div className="spotlight-v2__measure spotlight-v2__measure--two">B / 075</div>
@@ -531,7 +488,7 @@ export default function Home() {
           <div className="industry-story-grid">
             <Reveal className="industry-story" direction="left">
               <Link to="/about" className="industry-story__link">
-                <img src="/images/industries_serve.png" alt="Automated manufacturing applications" loading="lazy" />
+                <img src="/images/Photos/fabrication.jpeg" alt="Automated manufacturing applications" loading="lazy" decoding="async" />
                 <div className="industry-story__shade" />
                 <div className="industry-story__index">01</div>
                 <div className="industry-story__copy">
@@ -544,7 +501,7 @@ export default function Home() {
             </Reveal>
             <Reveal className="industry-story" direction="right" delay={90}>
               <Link to="/about" className="industry-story__link">
-                <img src="/images/our_competencies.png" alt="Control systems engineering team" loading="lazy" />
+                <img src="/images/Photos/Sales%20Team.jpeg" alt="Control systems engineering team" loading="lazy" decoding="async" />
                 <div className="industry-story__shade" />
                 <div className="industry-story__index">02</div>
                 <div className="industry-story__copy">

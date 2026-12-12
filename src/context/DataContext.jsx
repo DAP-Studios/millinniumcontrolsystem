@@ -135,7 +135,7 @@ export function DataProvider({ children }) {
       id,
       name: category.name,
       description: category.description || '',
-      image: category.image || '/images/cat_default.jpg',
+      image: category.image || '/images/Photos/Panel%20Departments.jpeg',
       brochureUrl: category.brochureUrl || ''
     };
 
